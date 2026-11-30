@@ -1,23 +1,14 @@
 class Solution {
+    static int[] dp;
     public int fib(int n) {
-        //Recursive Approach
-        //      if(n==0) return 0;
-        // if(n==1) return 1;
-        // return fib(n-1)+fib(n-2);
-     
-      if(n==0){
-        return 0;
-      }
-      else if(n==1){
-        return 1;
-      }
-      int firstTerm = 0;
-      int secondTerm =1;
-      for(int i =1;i<=n;i++){
-            int thirdTerm = firstTerm + secondTerm;
-            firstTerm = secondTerm ;
-            secondTerm = thirdTerm;
-      }
-      return firstTerm;
+       dp = new int[n+1];
+        return nthFibonacci(n);
+    }
+    public int nthFibonacci(int n){
+        if(n<=1) return n;
+        if(dp[n]!=0) return dp[n];
+        int ans = nthFibonacci(n-1) + nthFibonacci(n-2);
+        dp[n]= ans;
+        return ans;
     }
 }
