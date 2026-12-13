@@ -23,4 +23,8 @@
 |  |
 | ------- |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
+## Linked List
+|  |
+| ------- |
+| [0725-split-linked-list-in-parts](https://github.com/anshk1970/Leetcode_DSA/tree/master/0725-split-linked-list-in-parts) |
 <!---LeetCode Topics End-->
