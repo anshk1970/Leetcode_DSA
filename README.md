@@ -37,4 +37,8 @@
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/anshk1970/Leetcode_DSA/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
