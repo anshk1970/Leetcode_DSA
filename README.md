@@ -7,12 +7,14 @@
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Sorting
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
+| [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Hash Table
 |  |
 | ------- |
