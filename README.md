@@ -8,6 +8,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Sorting
 |  |
 | ------- |
@@ -17,6 +18,7 @@
 | ------- |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Greedy
 |  |
 | ------- |
@@ -29,6 +31,7 @@
 |  |
 | ------- |
 | [0725-split-linked-list-in-parts](https://github.com/anshk1970/Leetcode_DSA/tree/master/0725-split-linked-list-in-parts) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Stack
 |  |
 | ------- |
