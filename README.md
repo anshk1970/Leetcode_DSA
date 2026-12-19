@@ -66,4 +66,5 @@
 |  |
 | ------- |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anshk1970/Leetcode_DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
+| [2490-circular-sentence](https://github.com/anshk1970/Leetcode_DSA/tree/master/2490-circular-sentence) |
 <!---LeetCode Topics End-->
