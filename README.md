@@ -62,4 +62,8 @@
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+## String
+|  |
+| ------- |
+| [1957-delete-characters-to-make-fancy-string](https://github.com/anshk1970/Leetcode_DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
 <!---LeetCode Topics End-->
