@@ -47,6 +47,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/anshk1970/Leetcode_DSA/tree/master/0007-reverse-integer) |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/anshk1970/Leetcode_DSA/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Tree
 |  |
 | ------- |
@@ -73,4 +74,8 @@
 |  |
 | ------- |
 | [0884-uncommon-words-from-two-sentences](https://github.com/anshk1970/Leetcode_DSA/tree/master/0884-uncommon-words-from-two-sentences) |
+## Geometry
+|  |
+| ------- |
+| [2481-minimum-cuts-to-divide-a-circle](https://github.com/anshk1970/Leetcode_DSA/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 <!---LeetCode Topics End-->
