@@ -24,6 +24,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/anshk1970/Leetcode_DSA/tree/master/0884-uncommon-words-from-two-sentences) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/anshk1970/Leetcode_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Greedy
@@ -57,20 +58,24 @@
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anshk1970/Leetcode_DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/anshk1970/Leetcode_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0104-maximum-depth-of-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anshk1970/Leetcode_DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/anshk1970/Leetcode_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
 ## String
 |  |
@@ -90,4 +95,8 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anshk1970/Leetcode_DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+## Design
+|  |
+| ------- |
+| [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
 <!---LeetCode Topics End-->
