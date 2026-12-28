@@ -8,6 +8,7 @@
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
 | [2196-create-binary-tree-from-descriptions](https://github.com/anshk1970/Leetcode_DSA/tree/master/2196-create-binary-tree-from-descriptions) |
@@ -16,6 +17,7 @@
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
+| [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Hash Table
 |  |
@@ -30,6 +32,7 @@
 ## Greedy
 |  |
 | ------- |
+| [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
 ## Matrix
 |  |
@@ -99,4 +102,8 @@
 |  |
 | ------- |
 | [1261-find-elements-in-a-contaminated-binary-tree](https://github.com/anshk1970/Leetcode_DSA/tree/master/1261-find-elements-in-a-contaminated-binary-tree) |
+## Counting Sort
+|  |
+| ------- |
+| [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 <!---LeetCode Topics End-->
