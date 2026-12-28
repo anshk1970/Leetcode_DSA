@@ -8,6 +8,7 @@
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
+| [0539-minimum-time-difference](https://github.com/anshk1970/Leetcode_DSA/tree/master/0539-minimum-time-difference) |
 | [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [1975-maximum-matrix-sum](https://github.com/anshk1970/Leetcode_DSA/tree/master/1975-maximum-matrix-sum) |
@@ -17,6 +18,7 @@
 |  |
 | ------- |
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
+| [0539-minimum-time-difference](https://github.com/anshk1970/Leetcode_DSA/tree/master/0539-minimum-time-difference) |
 | [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anshk1970/Leetcode_DSA/tree/master/0747-largest-number-at-least-twice-of-others) |
 ## Hash Table
@@ -55,6 +57,7 @@
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/anshk1970/Leetcode_DSA/tree/master/0007-reverse-integer) |
+| [0539-minimum-time-difference](https://github.com/anshk1970/Leetcode_DSA/tree/master/0539-minimum-time-difference) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/anshk1970/Leetcode_DSA/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Tree
 |  |
@@ -83,6 +86,7 @@
 ## String
 |  |
 | ------- |
+| [0539-minimum-time-difference](https://github.com/anshk1970/Leetcode_DSA/tree/master/0539-minimum-time-difference) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/anshk1970/Leetcode_DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anshk1970/Leetcode_DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
 | [2490-circular-sentence](https://github.com/anshk1970/Leetcode_DSA/tree/master/2490-circular-sentence) |
