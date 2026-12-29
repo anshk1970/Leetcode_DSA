@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/anshk1970/Leetcode_DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
+| [0238-product-of-array-except-self](https://github.com/anshk1970/Leetcode_DSA/tree/master/0238-product-of-array-except-self) |
 | [0414-third-maximum-number](https://github.com/anshk1970/Leetcode_DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/anshk1970/Leetcode_DSA/tree/master/0496-next-greater-element-i) |
@@ -110,4 +111,8 @@
 |  |
 | ------- |
 | [0561-array-partition](https://github.com/anshk1970/Leetcode_DSA/tree/master/0561-array-partition) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/anshk1970/Leetcode_DSA/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
