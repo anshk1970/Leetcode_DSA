@@ -91,6 +91,7 @@
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/anshk1970/Leetcode_DSA/tree/master/0125-valid-palindrome) |
 | [0539-minimum-time-difference](https://github.com/anshk1970/Leetcode_DSA/tree/master/0539-minimum-time-difference) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/anshk1970/Leetcode_DSA/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/anshk1970/Leetcode_DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
@@ -132,4 +133,5 @@
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/anshk1970/Leetcode_DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0125-valid-palindrome](https://github.com/anshk1970/Leetcode_DSA/tree/master/0125-valid-palindrome) |
 <!---LeetCode Topics End-->
